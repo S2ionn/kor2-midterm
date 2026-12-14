@@ -167,6 +167,9 @@ body.drawing .pen .tools{display:flex}
 .pen #clr.arm{background:#e5322d;color:#fff}
 .toast{position:fixed;left:50%;top:calc(60px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:50;background:#1d2433;color:#fff;font-size:14px;padding:8px 14px;border-radius:9px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:1}
+/* 밑줄 끊김 방지 */
+body{text-decoration-skip-ink:none}
+u{text-underline-offset:.25em}
 </style>
 
 <div class="wrap" id="wrap">
